@@ -1,5 +1,5 @@
 /* MAX TRACER Golf — © 2026 Jameson Stephenson. All rights reserved. */
-const CACHE = 'maxtracer-b21';
+const CACHE = 'maxtracer-b22';
 const SHELL = [
   './', './index.html', './privacy.html', './manifest.webmanifest',
   './max-trace-logo.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png',
